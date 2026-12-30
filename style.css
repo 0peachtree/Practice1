@@ -1,0 +1,41 @@
+main {
+  background: gray;
+  padding: 16px;
+}
+
+/* new div must for flex */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.card {
+  flex: 1 1 220px;
+  background: #fff;
+  padding: 10px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* for edit and delete  */
+.card a {
+  display: inline-flex;
+  gap: 10px;
+}
+
+.container {
+  padding: 2px 16px;
+}
+
+/* for form  */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 320px;
+}
